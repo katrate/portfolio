@@ -351,5 +351,26 @@
       "filename": "manifest_handler.js",
       "code": "chrome.storage.sync.get(['customBoards', 'themeColor'], (res) => {\n  renderCustomNewTab(res.customBoards || []);\n  applyToolbarPalette(res.themeColor || '#0052FF');\n});"
     }
+  },
+  {
+    "id": "project-16",
+    "name": "Streamsync",
+    "category": "TOOLS",
+    "categoryLabel": "Music",
+    "tagline": "Synchronized group music player",
+    "description": "Synchronized group music player — listen together in real time.",
+    "language": "Dart, Javascript, C++, Cmake",
+    "tags": [
+      "Music"
+    ],
+    "githubUrl": "https://github.com/katrate/streamsync",
+    "image": "/assets/synapse.jpg",
+    "codeSnippet": {
+      "lang": "typescript",
+      "filename": "main.ts",
+      "code": "// your code here"
+    },
+    "liveUrl": "https://streamsync-9mhl.onrender.com/",
+    "releasesUrl": "https://github.com/katrate/streamsync/releases/tag/v1.0"
   }
 ]
