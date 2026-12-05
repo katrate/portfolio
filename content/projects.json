@@ -26,30 +26,6 @@
     "benchmark": ".kl → C TRANSPILED"
   },
   {
-    "id": "kwamlinux",
-    "name": "kwamlinux",
-    "category": "LANGUAGES",
-    "categoryLabel": "Custom Linux Distro & OS",
-    "tagline": "Arch-kernel Linux with Windows app support, Kali tools & Mac design",
-    "description": "A custom Arch-based Linux kernel distribution fusing Windows app execution, Kali cybersecurity packages, Arch customizability, and sleek Mac aesthetic desktop polish.",
-    "language": "Shell",
-    "tags": [
-      "Arch Linux",
-      "Kernel",
-      "Wine/Proton",
-      "Kali Security",
-      "Mac UI"
-    ],
-    "githubUrl": "https://github.com/katrate/kwamlinux",
-    "image": "/assets/nebula.jpg",
-    "codeSnippet": {
-      "lang": "bash",
-      "filename": "kwam_bootstrap.sh",
-      "code": "# KwamLinux Core Distribution Builder\necho \"Bootstrapping KwamLinux Kernel on Arch Foundation...\"\npacman -Syu --noconfirm base-devel linux-zen linux-zen-headers\npacman -S --noconfirm wine-staging winetricks kali-tools-top10\nsystemctl enable kwam-compositor.service"
-    },
-    "status": "building"
-  },
-  {
     "id": "pxl",
     "name": "Pxl",
     "category": "LANGUAGES",
