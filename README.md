@@ -1,32 +1,38 @@
-# React + TypeScript + Vite
+# portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Personal portfolio site built with React, TypeScript, and Vite.
 
-Currently, two official plugins are available:
+A project-showcase site with a custom landing experience: hero section, projects grid, about, contact, terminal-style and matrix-style visual touches, and a command palette for quick navigation.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## What it does
 
-## React Compiler
+- Shows projects, experience, and contact info in one scrollable site.
+- Has interactive UI flourishes (cursor effects, marquee, terminal-style elements).
+- Includes an admin/work section for internal-ish pages.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Stack
 
-## Expanding the Oxlint configuration
+- React + TypeScript + Vite.
+- Custom components for the main sections.
+- CSS-driven visuals and a few audio FX helpers.
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+## Get started
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Open the dev URL and navigate with the navbar or command palette.
+
+## Project layout
+
+- `src/components/` — page sections and interactive pieces.
+- `src/pages/` — AdminPage and WorkPage.
+- `src/context/` — small React contexts for nav/lenis-style behavior.
+- `src/utils/` — audio FX helpers.
+
+## Notes
+
+- This is a personal portfolio, not a template. The flare is intentional, not generic.
+- Some components have backup copies in the source; clean those up if they're no longer needed.
