@@ -120,28 +120,6 @@
     "status": "building"
   },
   {
-    "id": "shellmax",
-    "name": "shellmax",
-    "category": "CLI",
-    "categoryLabel": "Terminal Utility",
-    "tagline": "Terminal session multiplexer and command automation suite",
-    "description": "A command-line session enhancer providing layout splits, automated script triggering, and terminal productivity shortcuts.",
-    "language": "JavaScript",
-    "tags": [
-      "CLI",
-      "Terminal",
-      "Multiplexer",
-      "Automation"
-    ],
-    "githubUrl": "https://github.com/katrate/shellmax",
-    "image": "/assets/palimpsest.jpg",
-    "codeSnippet": {
-      "lang": "javascript",
-      "filename": "shellmax_cli.js",
-      "code": "#!/usr/bin/env node\nconsole.log('ShellMax v1.0.4 - Initializing terminal split buffers...');"
-    }
-  },
-  {
     "id": "aisignbridge",
     "name": "AISignBridge",
     "category": "WEBSITES",
@@ -212,6 +190,7 @@
       "filename": "note_store.ts",
       "code": "export const useNoteStore = create((set) => ({\n  notes: [],\n  activeNoteId: null,\n  addNote: (title) => set((state) => ({\n    notes: [\n      { id: crypto.randomUUID(), title, content: '', updatedAt: Date.now() },\n      ...state.notes\n    ]\n  })),\n}));"
     },
+    "liveUrl": "https://notie-app-inky.vercel.app/",
     "releasesUrl": "https://github.com/katrate/notie/releases/tag/v0.1.11",
     "status": "active"
   },
