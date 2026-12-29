@@ -269,7 +269,7 @@
     "name": "blazeshare",
     "category": "TOOLS",
     "categoryLabel": "P2P Transfer Tool",
-    "tagline": "⚡ Instant ephemeral file sharing. Nothing stored, wire-speed transfer.",
+    "tagline": "Instant ephemeral file sharing. Nothing stored, wire-speed transfer.",
     "description": "Zero-storage, privacy-first P2P file transfer. Files stream directly between browsers via WebRTC data channels with authenticated chunk validation.",
     "language": "JavaScript",
     "tags": [
